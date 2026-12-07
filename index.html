@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Website</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-neutral-100 text-neutral-700 font-sans">
+
+  <!-- Header -->
+  <header class="bg-white shadow">
+    <nav class="max-w-5xl mx-auto flex items-center justify-between p-4">
+      <h1 class="text-2xl font-bold text-[#a65419]">My Website</h1>
+      <ul class="flex gap-6">
+        <li><a href="#home" class="nav-link hover:text-[#a65419]">Home</a></li>
+        <li><a href="#features" class="nav-link hover:text-[#a65419]">Features</a></li>
+        <li><a href="#contact" class="nav-link hover:text-[#a65419]">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="home" class="max-w-5xl mx-auto text-center py-20 px-4">
+      <h2 class="text-4xl font-bold mb-4">Welcome to My Website</h2>
+      <p class="text-lg text-neutral-600 mb-8">
+        This page is built with HTML and Tailwind CSS.
+      </p>
+      <a href="#features" class="btn-brand inline-block px-6 py-3 rounded-lg">
+        Get Started
+      </a>
+    </section>
+
+    <!-- Cards -->
+    <section id="features" class="max-w-5xl mx-auto grid gap-6 md:grid-cols-3 py-12 px-4">
+      <div class="card bg-white p-6 rounded-lg shadow">
+        <h3 class="text-xl font-semibold mb-2">Card One</h3>
+        <p>Short description here.</p>
+      </div>
+      <div class="card bg-white p-6 rounded-lg shadow">
+        <h3 class="text-xl font-semibold mb-2">Card Two</h3>
+        <p>Short description here.</p>
+      </div>
+      <div class="card bg-white p-6 rounded-lg shadow">
+        <h3 class="text-xl font-semibold mb-2">Card Three</h3>
+        <p>Short description here.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="contact" class="bg-neutral-800 text-neutral-200 text-center p-6">
+    <p>&copy; 2026 My Website. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
